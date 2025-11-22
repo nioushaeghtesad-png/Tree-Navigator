@@ -1,0 +1,1 @@
+"TreeNavigator is a Python-based console application that allows users to dynamically create and explore a binary tree. It supports adding nodes interactively and provides both Breadth-First Search (BFS) and Depth-First Search (DFS) traversals. The program also generates a dictionary representation of the tree structure for better visualization." 
